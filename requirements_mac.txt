@@ -1,0 +1,10 @@
+openai==2.32.0
+PyAudio==0.2.14
+pydantic==2.13.3
+pydantic_core==2.46.3
+pyobjc==12.1
+pyobjc-core==12.1
+pyttsx3==2.99
+requests==2.33.1
+SpeechRecognition==3.16.1
+urllib3==2.6.3
