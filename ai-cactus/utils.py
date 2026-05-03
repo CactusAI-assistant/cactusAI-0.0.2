@@ -111,7 +111,7 @@ def get_wiki_summary(query: str) -> str:
             "explaintext": True,
             "titles": page_title,
             "format": "json",
-            "exsentences": 3,
+            "exsentences": 5,
         })
         pages = summary_resp.json().get("query", {}).get("pages", {})
         extract = next(iter(pages.values())).get("extract", "").strip()
