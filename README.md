@@ -22,13 +22,25 @@
 
 ---
 
-### Установка:
+### Установка **cactus ai** на MacOS/Windows/Linux:
 
 ```bash
 git clone https://github.com/muhammad-mirzoev/cactus-0.0.2.git
-cd ai-cactus
-pip install -r requirements.txt
 ```
+
+**Как только вы клонировали проект на ваш ПК, вам нужно заранее подготовить зависимости (requirements_windows/mac) которые подойдут на вашу ОС-му**
+
+```bash
+Зависимости на macOS:
+pip install -r requirements_mac.txt
+```
+
+```bash
+Зависимости на Windows:
+pip install -r requirements_windows.txt
+```
+
+После установки нужных вам зависимостей на вашу ОС, вам нужно настроить речь для **Cactus-Ассистента** (файл speech.py) **"там уже есть объяснение что нужно настроить"**
 
 ### Настройка:
 
@@ -42,6 +54,7 @@ OPENAI_API_KEY  = "..."   # platform.openai.com → нужен аккаунт
 Запуск:
 
 ```bash
+cd ai-cactus
 python main.py
 ```
 
@@ -141,29 +154,15 @@ python main.py
 ### Структура проекта
 
 ```
-cactus/
-├── main.py        # Точка входа, главный цикл
-├── commands.py    # Роутер команд и обработчики
-├── speech.py      # Распознавание и синтез речи
-├── utils.py       # Погода, браузер, YouTube
-├── ai.py          # Интеграция с GPT
-├── config.py      # Все настройки
-└── requirements.txt
-```
-
----
-
-## Зависимости
-
-Напоминаю:
-```bash
-pip install -r requirements.txt
-```
-Самое важные зависимости:
-```
-pyttsx3
-SpeechRecognition
-PyAudio
-requests
-openai
+cactus-0.0.2/
+├── ai-cactus
+|        ├── main.py        # Точка входа, главный цикл
+|        ├── commands.py    # Роутер команд и обработчики
+|        ├── speech.py      # Распознавание и синтез речи
+|        ├── utils.py       # Погода, браузер, YouTube
+|        ├── ai.py          # Интеграция с GPT
+|        └── config.py      # Все настройки
+├── README.md
+├── requirements_mac.txt
+└── requirements_windows.txt
 ```
